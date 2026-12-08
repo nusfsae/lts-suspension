@@ -46,8 +46,8 @@ The runner assembles a temporary `+lts` package sandbox in `build/`
   `SuspensionState`/corner property names feeding the per-corner
   telemetry channels (`damperPos_FL`, `Fz_FL`, ...). Renaming any of
   them is a **contract change** — see "Changing the contract" on the
-  [Contracts page](https://jyjh.github.io/lts/contracts/).
-- Details: <https://jyjh.github.io/lts/repo-split/>
+  [Contracts page](https://nusfsae.github.io/docs/lts/repos-contracts/contracts/).
+- Details: <https://nusfsae.github.io/docs/lts/workflow-governance/decision-log/>
 
 ## Anti-roll-bar force and integration
 
@@ -75,3 +75,12 @@ live; the bound responds immediately to stiffness, effective motion ratio,
 unsprung mass, integration cap, and axle bar-rate changes.
 Private transient handle caches support the manager's value-class semantics
 without retaining component handles or sharing physical state between copies.
+
+## Documentation
+
+All LTS documentation lives at <https://nusfsae.github.io/docs/lts/> (source: [`nusfsae/docs`](https://github.com/nusfsae/docs)):
+
+- [Suspension component page](https://nusfsae.github.io/docs/lts/main-simulation/components/suspension/)
+- [Component Contracts](https://nusfsae.github.io/docs/lts/repos-contracts/contracts/)
+- [Repositories & Sync](https://nusfsae.github.io/docs/lts/repos-contracts/repos/)
+- [Repository Split Plan & Decision Log](https://nusfsae.github.io/docs/lts/workflow-governance/decision-log/)
